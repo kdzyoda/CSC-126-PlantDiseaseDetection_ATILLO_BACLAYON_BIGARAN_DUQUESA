@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large redundant video/weight artifacts (>100 MB GitHub limit)
+*.avi
+runs/detect/train/weights/last.pt
+
+# OS / Editor
+.DS_Store
+Thumbs.db
