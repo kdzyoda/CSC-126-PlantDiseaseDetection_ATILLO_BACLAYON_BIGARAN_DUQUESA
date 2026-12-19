@@ -8,6 +8,13 @@ venv/
 *.avi
 runs/detect/train/weights/last.pt
 
+# Local-only documentation drafts & helper assets
+CSC126_Final_Project_Documentation.docx
+CSC126_Final_Project_Documentation.pdf
+CSC126_YouTube_Video_Script.pdf
+CSU_CCIS_Header_HD.png
+PROJECT_NOTES.md
+
 # OS / Editor
 .DS_Store
 Thumbs.db
